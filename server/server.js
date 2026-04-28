@@ -6,6 +6,9 @@ import router from "./routes/userRoutes.js";
 import MessageRouter from "./routes/messageRoutes.js";
 import { Server } from "socket.io";
 import http from "http";
+import dotenv from "dotenv";
+
+dotenv.config();
 
 // create express app
 const app = express();

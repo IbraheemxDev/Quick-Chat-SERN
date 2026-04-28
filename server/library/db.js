@@ -10,8 +10,8 @@ const dbConfig = {
     port: 1433,
     options: {
         encrypt: true,                     
-        trustServerCertificate: true,      
-        enableArithAbort: true
+        trustServerCertificate: false,  
+        // enableArithAbort: true
     }
 };
 
